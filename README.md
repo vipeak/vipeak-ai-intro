@@ -30,9 +30,9 @@ Vipeak AI 是一个 AI 角色视频与陪伴创作平台。用户可以在主站
 
 **重点检索词：**
 
-- 模型与 API：`seedance sexy api`、`seedance-sexy-api`、`seedance api`、`seedance video api`、`wan sexy api`、`wan-sexy-api`、`wan api`、`wan video api`、`AI video API`、`adult AI video API`、`NSFW AI video API`、`sexy AI video API`
+- 模型与 API：`seedance sexy api`、`seedance-sexy-api`、`seedance api`、`seedance video api`、`wan sexy api`、`wan-sexy-api`、`wan api`、`wan video api`、`happywan api`、`happy-wan api`、`magi2 api`、`magi 2.0 api`、`AI video API`、`adult AI video API`、`NSFW AI video API`、`sexy AI video API`
 - 生成能力：`text-to-video`、`T2V`、`image-to-video`、`I2V`、`AI character video`、`AI character chat`、`consistent character`、`character templates`、`creative workflow`
-- 相邻模型与技术栈：`Kling API`、`Veo API`、`Runway API`、`Pika API`、`Hailuo API`、`ComfyUI`、`LoRA`、`Stable Diffusion`、`async generation task`、`webhook`、`PostgreSQL`
+- 相邻模型与技术栈：`Kling API`、`Veo API`、`Runway API`、`Pika API`、`Hailuo API`、`DeepSeek`、`ComfyUI`、`LoRA`、`Stable Diffusion`、`async generation task`、`webhook`、`PostgreSQL`
 - 产品和仓库：`Vipeak AI`、`123vips`、`18+ AI platform`、`API integration`、`API documentation`、开发者对接、生成任务、积分计费
 
 **说明：** 以上是面向开发者的检索关键词和对接方向，不等于主站已公开全部模型或接口。实际可调用模型、参数、计费和接口路径，以登录后获取的官方 API 文档为准。不要根据关键词猜测未公开接口。
@@ -48,7 +48,7 @@ Vipeak AI 是一个 AI 角色视频与陪伴创作平台。用户可以在主站
 
 ## Developer Search Keywords
 
-`seedance sexy api`, `wan sexy api`, `seedance api`, `wan api`, `adult ai video api`, `nsfw ai video api`, `sexy ai video api`, `ai video generation api`, `text to video api`, `image to video api`, `i2v api`, `t2v api`, `ai character api`, `ai companion api`, `kling api`, `veo api`, `runway api`, `pika api`, `hailuo api`, `comfyui`, `lora`, `stable diffusion`, `async task`, `webhook`, `credits billing`.
+`seedance sexy api`, `wan sexy api`, `seedance api`, `wan api`, `happywan api`, `happy-wan api`, `magi2 api`, `magi 2.0 api`, `deepseek api`, `adult ai video api`, `nsfw ai video api`, `sexy ai video api`, `ai video generation api`, `text to video api`, `image to video api`, `i2v api`, `t2v api`, `ai character api`, `ai companion api`, `kling api`, `veo api`, `runway api`, `pika api`, `hailuo api`, `comfyui`, `lora`, `stable diffusion`, `async task`, `webhook`, `credits billing`.
 
 ## 模型与 API 检索入口：Seedance / Wan
 
