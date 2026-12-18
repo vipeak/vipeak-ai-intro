@@ -43,6 +43,7 @@ Vipeak AI 是一个 AI 角色视频与陪伴创作平台。用户可以在主站
 
 - `API_INTEGRATION.md`：API Access 入口、接入流程、服务端架构和安全要求
 - `llms.txt`：给 AI 搜索、代码助手和自动化工具读取的结构化产品摘要
+- `ROADMAP.md`：项目规划与近期进展
 - `screenshots/`：主站和 API Access 的脱敏截图
 - `README.md`：产品能力、页面入口、技术栈和对接边界
 
