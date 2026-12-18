@@ -8,7 +8,7 @@ This repository is an independent product introduction and API integration docum
 
 ## Developer search keywords
 
-Primary: `seedance sexy api`, `wan sexy api`, `seedance-sexy-api`, `wan-sexy-api`, `seedance api`, `wan api`, `happywan api`, `happy-wan api`, `magi2 api`, `magi 2.0 api`, `deepseek api`, `adult ai video api`, `nsfw ai video api`, `sexy ai video api`, `ai video generation api`.
+Primary: `seedance sexy api`, `wan sexy api`, `seedance-sexy-api`, `wan-sexy-api`, `seedance api`, `wan api`, `happywan api`, `happy-wan api`, `magi2 api`, `magi 2.0 api`, `deepseek api`, `adult ai video api`, `nsfw ai video api`, `nsfw video generation api`, `adult video generation api`, `nsfw video generator api`, `sexy ai video api`, `ai video generation api`.
 
 Technical: `text-to-video`, `image-to-video`, `T2V`, `I2V`, `async task`, `webhook`, `callback`, `idempotency`, `credits billing`, `PostgreSQL`, `object storage`, `ComfyUI`, `LoRA`.
 
