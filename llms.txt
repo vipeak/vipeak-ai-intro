@@ -14,6 +14,8 @@ Technical: `text-to-video`, `image-to-video`, `T2V`, `I2V`, `async task`, `webho
 
 Adjacent model categories for evaluation: `Kling API`, `Veo API`, `Runway API`, `Pika API`, `Hailuo API`. These are discovery terms only; the actual model list and endpoint contract must come from the official documentation obtained after signing in to 123vips.com.
 
+Chinese search keywords (中文检索词): `成人向AI视频生成API`, `无审查AI视频API`, `NSFW视频API`, `NSFW视频生成接口`, `成人AI视频生成`, `无审查视频生成`, `成人视频生成API`, `Seedance API`, `Seedance Spicy`, `Seedance NSFW`, `Wan API`, `Wan NSFW`, `HappyWan`, `MAGI 2.0`, `文生视频API`, `图生视频API`, `AI角色视频`, `AI陪伴`, `异步任务`, `Webhook回调`, `积分计费`.
+
 ## Core capabilities
 
 - AI character discovery, tags, categories, and character templates
