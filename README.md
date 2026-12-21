@@ -1,5 +1,12 @@
 # Vipeak AI 主站介绍与对接说明
 
+[![PyPI version](https://img.shields.io/pypi/v/vipeak-api.svg)](https://pypi.org/project/vipeak-api/)
+[![Python SDK](https://img.shields.io/badge/Python%20SDK-pip%20install%20vipeak--api-blue)](https://github.com/vipeak/vipeak-api)
+[![MCP server](https://img.shields.io/badge/MCP%20server-python%20-m%20vipeak__mcp-purple)](https://github.com/vipeak/vipeak-api)
+
+> 🚀 **想直接上手？** 安装官方 SDK —— `pip install vipeak-api` —— 几行 Python 就能生成视频；或用 MCP server（`python -m vipeak_mcp`）接入 Claude、Cursor、Codex。
+> 仓库：[vipeak/vipeak-api](https://github.com/vipeak/vipeak-api) · PyPI：[vipeak-api](https://pypi.org/project/vipeak-api/)
+
 > 主站地址：<https://123vips.com/>
 >
 > 本仓库只做产品介绍、截图和对接资料整理，不包含主站业务代码、用户数据、密钥或部署配置。
@@ -34,6 +41,12 @@ Vipeak AI 是一个 AI 角色视频与陪伴创作平台。用户可以在主站
 - 生成能力：`text-to-video`、`T2V`、`image-to-video`、`I2V`、`AI character video`、`AI character chat`、`consistent character`、`character templates`、`creative workflow`
 - 相邻模型与技术栈：`Kling API`、`Veo API`、`Runway API`、`Pika API`、`Hailuo API`、`DeepSeek`、`ComfyUI`、`LoRA`、`Stable Diffusion`、`async generation task`、`webhook`、`PostgreSQL`
 - 产品和仓库：`Vipeak AI`、`123vips`、`18+ AI platform`、`API integration`、`API documentation`、开发者对接、生成任务、积分计费
+
+**中文检索词：**
+
+- 核心词：`成人向AI视频生成API`、`无审查AI视频API`、`NSFW视频API`、`NSFW视频生成接口`、`成人AI视频生成`、`无审查视频生成`、`成人视频生成API`
+- 模型词：`Seedance API`、`Seedance Spicy`、`Seedance NSFW`、`Wan API`、`Wan NSFW`、`HappyWan`、`MAGI 2.0`
+- 能力词：`文生视频API`、`图生视频API`、`AI角色视频`、`AI陪伴`、`异步任务`、`Webhook回调`、`积分计费`
 
 **说明：** 以上是面向开发者的检索关键词和对接方向，不等于主站已公开全部模型或接口。实际可调用模型、参数、计费和接口路径，以登录后获取的官方 API 文档为准。不要根据关键词猜测未公开接口。
 
